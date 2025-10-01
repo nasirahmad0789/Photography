@@ -1,0 +1,134 @@
+*{
+padding:0;
+margin:0;
+background-color:#f1f1f1;
+font-family: Ver, sans-serif;
+font-size: 15px;
+line-height: 1.5;
+box-sizing: border-box;
+}
+
+
+section{
+    width: 95%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#content{
+    width: 50%;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 1.5rem;
+    background-color: #f1f1f1;
+}
+
+
+
+form{
+    margin-top: 1rem;
+    padding: 1rem;
+    background-color:rgb(220, 220, 220);
+    
+}
+
+label, p, h1{
+    background-color: rgb(220, 220, 220);
+    font-size: 12px
+}
+
+input[type="text"],[type="email"]{
+    width: 100%;
+    border-width:0;
+    margin-bottom: 1rem;
+}
+
+p{
+    margin-bottom: 1rem;
+}
+
+h1{
+    padding: 1.5rem;
+    font-size: 1.2rem;
+    text-align: center;
+}
+
+
+input[type="submit"]{
+    width: 100%;
+    background-color: rgb(75, 75, 75);
+    color: #f1f1f1;
+    height: 2rem;
+}
+
+
+input[type="submit"]:hover{
+    color: black;
+    background-color: lightgray;
+}
+
+img{
+    padding: 0;
+   display: block;
+   margin-left: auto;
+   margin-right: auto; 
+   margin-top: 0;
+   margin-bottom:0.5rem;
+}
+
+
+#profile{
+    position: relative;
+}
+
+nav{
+    background-color:rgb(220, 220, 220);
+    width: 11.6rem;
+    height: 1.5rem;
+    border-radius: 5px;
+    position: absolute;
+    top: 51%;
+    left: 43%;
+
+}
+
+span{
+    background-color: transparent;
+    position: absolute;
+    top: 17%;
+    left: 35%;
+    padding: 1.6rem;
+    border: 1.5px solid white;
+    color: white;
+    font-size: 22px;
+    text-align: center;
+}
+
+span > p{
+    font-size: 35px;
+    background-color: transparent;
+    text-align: center;
+}
+
+a{
+    background-color:rgb(220, 220, 220);
+    text-decoration: none;
+    margin: 0;
+    margin-right: 0; 
+    padding: 0.5rem;
+    color: black;
+}
+
+a:hover{
+    background-color: darkgray;
+}
+
+
+a:nth-child(3){
+border-radius: 0 5px 5px 0;
+}
+
+a:nth-child(1) {
+border-radius: 5px 0 0 5px;
+}
+
